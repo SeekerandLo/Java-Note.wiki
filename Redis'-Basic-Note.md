@@ -25,3 +25,6 @@
 `setnx key value` :如果不存在key，就set value，如果存在不操作  
 `mset key value [key value ...]` :批量set key value  
 `mget key [key ...]` :批量的get key  
+
+***
+### list
