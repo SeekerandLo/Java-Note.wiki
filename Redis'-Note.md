@@ -10,3 +10,18 @@
 - Sets(集合)是 Strings 类型的无序集合。每个集合中的各个元素不能重复。
 - Sorted Sets(有序集合)也是 Strings 类型元素的集合，每个元素都有一个权，通过权来排序。通过权值有序获取元素。
 - Hashe(哈希)类似于map，key是string，value是一个键值对
+
+## 基本命令
+### string
+`set key value` :set方法  
+`append key value` :在该key的value后拼接value  
+`strlen key` :获取该key的value的长度  
+`incr key` :将该key的value转成Integer格式，加1，如果不能转成数字的会报错  
+`incyby key #` :增加 #(一个数字)  
+`decrby key #` :减少 #  
+`getrange key start end` :提供范围获取value，{0，-1}是获取全部，{0，index}获取一部分   
+`setrange key offset value` :从offset开始set value，如果offset是0，会替换前面。如果offset是value的长度，就相当于拼接  
+`setex key expire value` :set一个有寿命的key value，expire 过后会删除key value  
+`setnx key value` :如果不存在key，就set value，如果存在不操作  
+`mset key value [key value ...]` :批量set key value  
+`mget key [key ...]` :批量的get key  
