@@ -48,4 +48,10 @@
 `smembers key` :查看  
 `sismember key member` :查看该set中是否含有某个成员，含有返回1，没有返回0  
 `scard key` :获取该set中的元素个数   
-`srandmember key [count]` :随机在该set中返回count个元素
+`srandmember key [count]` :随机在该set中返回count个元素  
+`spop key [count]` :随机出栈，不写count默认1个  
+`smove source destination member` :把source中的member移动到destination中
+- 数学集合类
+`sdiff` :
+
+ 
