@@ -28,3 +28,15 @@
 
 ***
 ### list
+`lpush key value [value ...]` :插入  
+`lrange key start end` :获取  
+`rpush key value [value ...]` :插入  
+`lpop key` :出栈顶  
+`rpop key` :出栈底  
+`lindex key index` :按照索引获取元素，从上到下  
+`llen key` :获取list的元素的个数  
+`lrm key count value` :删除多个值    
+`ltrim key start end` :截取一个范围的值再赋给key  
+`rpoplpush source destination` :出栈一个栈底再入栈到另一个的栈顶  
+`lset key index value` :把指定index上的元素换成value  
+`linsert key before|after pivot value` :在pivot 之前|之后 插入value
