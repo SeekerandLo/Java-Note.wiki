@@ -40,3 +40,12 @@
 `rpoplpush source destination` :出栈一个栈底再入栈到另一个的栈顶  
 `lset key index value` :把指定index上的元素换成value  
 `linsert key before|after pivot value` :在pivot 之前|之后 插入value
+
+***
+
+### set
+`sadd key member [member ...]` :添加  
+`smembers key` :查看  
+`sismember key member` :查看该set中是否含有某个成员，含有返回1，没有返回0  
+`scard key` :获取该set中的元素个数   
+`srandmember key [count]` :随机在该set中返回count个元素
