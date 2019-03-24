@@ -72,4 +72,13 @@
 `hsetnx key field value` :如果不存在field才set值，返回1，如果存在不会set，返回0 
 
 *** 
- 
+### zset(sorted set)
+`zadd key [NX|XX] [CH] [INCR] score member [scord member ...]` :不加参数的话，只是添加key和带有scord的value。  
+- zadd参数介绍  
+`XX` :仅更新存在的成员，不添加新成员  
+`NX` :如果不存在才更新，只添加新成员    
+
+`zrange key start end [withscords]` :获取zset的值，如果不填`withscores`获取的只是value，填上获取的还有score  
+
+`zrangebyscore key min max [withsocres] [limit offset count]` :获取指定score范围的value  
+- zrangebyscore参数介绍  
