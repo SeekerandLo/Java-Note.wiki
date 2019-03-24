@@ -51,7 +51,14 @@
 `srandmember key [count]` :随机在该set中返回count个元素  
 `spop key [count]` :随机出栈，不写count默认1个  
 `smove source destination member` :把source中的member移动到destination中
-- 数学集合类
-`sdiff` :
+- 数学集合类  
+`sdiff key [key ...]` :多个set之间的差集  
+`sinter key [key ...]` :多个set的交集  
+`sunion key [key ...]` :多个set的并集  
+
+***
+### hash
+
+
 
  
