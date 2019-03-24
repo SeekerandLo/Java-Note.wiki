@@ -76,9 +76,23 @@
 `zadd key [NX|XX] [CH] [INCR] score member [scord member ...]` :不加参数的话，只是添加key和带有scord的value。  
 - zadd参数介绍  
 `XX` :仅更新存在的成员，不添加新成员  
-`NX` :如果不存在才更新，只添加新成员    
+`NX` :如果不存在才更新，只添加新成员  
+`CH` :修改返回值为发生变化的成员总数，原始是返回新添加成员的总数 (CH 是 changed 的意思)。更改的元素是新添加的成员，已经存在的成员更新分数。 所以在命令中指定的成员有相同的分数将不被计算在内。注：在通常情况下，ZADD返回值只计算新添加成员的数量。 
+`INCR` :当ZADD指定这个选项时，成员的操作就等同ZINCRBY命令，对成员的分数进行递增操作。   
 
 `zrange key start end [withscords]` :获取zset的值，如果不填`withscores`获取的只是value，填上获取的还有score  
+`zrem key member [member ...]` :删除zset下的一个或多个value
 
 `zrangebyscore key min max [withsocres] [limit offset count]` :获取指定score范围的value  
 - zrangebyscore参数介绍  
+`(` :不包含，(90 表示不包含90的value  
+`limit offset count` :从结果中再截取，offset开始下标，count个数  
+
+`zcard key` :获取set的元素的个数，只算value的个数  
+`zcount key min max` :统计score在min~max之间的value的个数  
+`zrank key member` :获取member在zset中的index  
+`zscore key member` :获取zset中member的score  
+`zrevrank key member` :逆序zset获取member的index  
+`zrevrange key start stop [withscores]` :逆序zset，输出  
+`zrevrangebyscore key max min [withscores] [limit offset count]` :score从大到小，输出  
+  
