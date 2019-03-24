@@ -58,7 +58,18 @@
 
 ***
 ### hash
+`hset key field value` :set一个hash的值，“value” 以键值对的形式    
+`hget key field` :get一个hash中某个field的value  
+`hmset key field value [field value ...]` :set多个键值对到hash中    
+`hgetall key` :获取整个hash的内容  
+`hdel key field [field ...]` :删除hash中的 field 和 value  
+`hlen key` :获取hash的元素(键值对)的个数   
+`hexists key field` :判断hash中是否含有field，如果有返回1，没有返回0  
+`hkeys key` :获取hash中的所有field  
+`hvals key` :获取hash中的所有value  
+`hincrby key field increment` :给hash的对象的field的value增加increment(value需能转化为Integer)  
+`hincrbyfloat key field increment` :增加increment，但是是float型的小数，与Integer相加需认真  
+`hsetnx key field value` :如果不存在field才set值，返回1，如果存在不会set，返回0 
 
-
-
+*** 
  
