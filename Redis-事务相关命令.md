@@ -37,3 +37,4 @@
 可以监控一个或多个key，如果事务执行之前key的value被改变，则事务中断
 
 ### UNWATCH(unwatch)
+取消对所有key的监控
