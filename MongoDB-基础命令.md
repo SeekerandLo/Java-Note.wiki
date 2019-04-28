@@ -13,6 +13,8 @@
 
 ### 查询
 - db.collection.find()
+  - 指定等于条件  find({ field:value , ...})
+  - 使用查询操作符指定条件 find( field:{ operator:value } , ...)。例：db.users.find( { status: { $in: [ "P", "D" ] } } )
 
 ### 修改
 - db.collection.update()
