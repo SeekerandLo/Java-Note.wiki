@@ -20,6 +20,8 @@
   - **返回除排除字段之外的所有字段**，find({ status: "A" }, { name: 0 })，将会返回除了 name 之外的所有字段
   - [返回嵌入文档中的指定字段](http://www.mongoing.com/docs/tutorial/project-fields-from-query-results.html#return-specific-fields-in-embedded-documents)
   - [排除嵌入文档中的特定字段](http://www.mongoing.com/docs/tutorial/project-fields-from-query-results.html#suppress-specific-fields-in-embedded-documents)
+  - [映射数组中的特定字段](http://www.mongoing.com/docs/tutorial/project-fields-from-query-results.html#projection-on-embedded-documents-in-an-array)
+  - [映射返回数组中特定的数组元素](http://www.mongoing.com/docs/tutorial/project-fields-from-query-results.html#project-specific-array-elements-in-the-returned-array)
 ### 修改
 - db.collection.update()
 - db.collection.updateOne()
