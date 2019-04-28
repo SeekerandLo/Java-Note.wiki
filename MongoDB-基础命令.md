@@ -15,7 +15,11 @@
 - db.collection.find()
   - 指定等于条件  find({ field:value , ...})
   - 使用查询操作符指定条件 find( field:{ operator:value } , ...)。例：db.users.find( { status: { $in: [ "P", "D" ] } } )
-
+  - **返回指定字段及默认的_id字段**，find({ status: "A" }, { name: 1, status: 1 })，将查询 status 为 A 的文档，返回 name 字段和 status 字段
+  - **只返回指定字段**，find({ status: "A" }, { name: 1, status: 1, _id:0 })，将不会返回 _id 字段
+  - **返回除排除字段之外的所有字段**，find({ status: "A" }, { name: 0 })，将会返回除了 name 之外的所有字段
+  - [返回嵌入文档中的指定字段](http://www.mongoing.com/docs/tutorial/project-fields-from-query-results.html#return-specific-fields-in-embedded-documents)
+  - [排除嵌入文档中的特定字段](http://www.mongoing.com/docs/tutorial/project-fields-from-query-results.html#return-specific-fields-in-embedded-documents)
 ### 修改
 - db.collection.update()
 - db.collection.updateOne()
