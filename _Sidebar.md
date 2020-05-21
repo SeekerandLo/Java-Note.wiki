@@ -1,3 +1,3 @@
-# RPC 协议
+# RPC
 - [thrift]()
 - [pigeon]()
